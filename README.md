@@ -22,28 +22,30 @@ O minicurso tem como objetivo introduzir os alunos aos conceitos fundamentais e 
 
 ```
 sinform/
+├── atalhos.pdf
 ├── README.md
-├── script.sh
-├── exercicio1/
-│   ├── func.c
-│   ├── func.h
-│   └── main.c
-├── exercicio2/
-│   ├── func.c
-│   ├── func.h
-│   └── main.c
-├── exercicio3/
-│   ├── func.c
-│   ├── func.h
-│   └── main.c
-├── exercicio4/
-│   ├── func.c
-│   ├── func.h
-│   └── main.c
-└── exercicio5/
-    ├── func.c
-    ├── func.h
-    └── main.c
+└── desafio
+    ├── exercicio1/
+    │   ├── func.c
+    │   ├── func.h
+    │   └── main.c
+    ├── exercicio2/
+    │   ├── func.c
+    │   ├── func.h
+    │   └── main.c
+    ├── exercicio3/
+    │   ├── func.c
+    │   ├── func.h
+    │   └── main.c
+    ├── exercicio4/
+    │   ├── func.c
+    │   ├── func.h
+    │   └── main.c
+    ├── exercicio5/
+    │   ├── func.c
+    │   ├── func.h
+    │   └── main.c
+    └── script.sh
 ```
 
 ## Como Usar
