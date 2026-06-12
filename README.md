@@ -24,7 +24,7 @@ O minicurso tem como objetivo introduzir os alunos aos conceitos fundamentais e 
 sinform/
 ├── atalhos.pdf
 ├── README.md
-└── desafio
+└── .desafio
     ├── exercicio1/
     │   ├── func.c
     │   ├── func.h
